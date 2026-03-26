@@ -1,0 +1,78 @@
+export const dummydashboard = {
+  stats: [
+    {
+      title: "Today's Sales",
+      value: "₱1462.00",
+      sub: "4 orders today",
+      type: "currency",
+    },
+    {
+      title: "Total Orders",
+      value: "4",
+      sub: "Completed today",
+      type: "number",
+    },
+    {
+      title: "Weekly Revenue",
+      value: "₱15432.00",
+      sub: "Last 7 days",
+      type: "currency",
+    },
+    {
+      title: "Low Stock Items",
+      value: "6",
+      sub: "Need reorder",
+      type: "alert",
+    },
+  ],
+  peakHours: [
+    { time: "8AM", sales: 0, orders: 0 },
+    { time: "9AM", sales: 0, orders: 0 },
+    { time: "10AM", sales: 0, orders: 0 },
+    { time: "11AM", sales: 0, orders: 0 },
+    { time: "12PM", sales: 0, orders: 0 },
+    { time: "1PM", sales: 0, orders: 0 },
+    { time: "2PM", sales: 0, orders: 0 },
+    { time: "3PM", sales: 780, orders: 15 },
+    { time: "4PM", sales: 0, orders: 0 },
+    { time: "5PM", sales: 230, orders: 5 },
+    { time: "6PM", sales: 0, orders: 0 },
+    { time: "7PM", sales: 480, orders: 9 },
+    { time: "8PM", sales: 0, orders: 0 },
+    { time: "9PM", sales: 0, orders: 0 },
+  ],
+  categories: [
+    { name: "Rice Coffee Series", value: 41, color: "#2D4A3E" },
+    { name: "Premium Drinks", value: 33, color: "#5C7A63" },
+    { name: "Shimmer Juices", value: 15, color: "#8B6B4F" },
+    { name: "Frappe", value: 10, color: "#C4A484" },
+  ],
+  bestSellers: [
+    { name: "Barley Latte", qty: 3, revenue: 580 },
+    { name: "Barley Matcha", qty: 2.1, revenue: 450 },
+    { name: "Strawberry Cherry Shimmer", qty: 1, revenue: 200 },
+    { name: "Rice Coffee Mocha", qty: 1, revenue: 220 },
+    { name: "Java Chip Frappe", qty: 1, revenue: 210 },
+  ],
+  lowStock: [
+    {
+      name: "22oz Cups",
+      cat: "Cups & Lids",
+      qty: "450 pcs",
+      limit: "Reorder at 600 pcs",
+    },
+    {
+      name: "Coffee Beans (Robusta)",
+      cat: "Coffee",
+      qty: "8 kg",
+      limit: "Reorder at 10 kg",
+    },
+    {
+      name: "Rice Coffee Blend",
+      cat: "Coffee",
+      qty: "4 kg",
+      limit: "Reorder at 8 kg",
+    },
+    { name: "Oat Milk", cat: "Dairy", qty: "12 L", limit: "Reorder at 15 L" },
+  ],
+};
